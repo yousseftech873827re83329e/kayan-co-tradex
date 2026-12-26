@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كيان | Kayan Co Tradex للوساطة التجارية</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/logo.svg">
+<body id="top">
+<header>
+<a href="#top"><img width="163" src="assets/logo.svg" alt="KAYAN CO TRADEX"></a>
+<nav><a href="#top" class="active">الرئيسية</a><a href="#services">خدماتنا</a><a href="#calc">حاسبة الأقساط</a><a href="#about">من نحن</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a></nav>
+<button class="contact" data-ask="2"><svg viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v6q0 5-7 5M3 12h4v7H5q-2 0-2-2zM21 12h-4v7h3"/></svg>اطلب استشارة</button>
+<button id="menu" aria-label="القائمة" aria-expanded="false">☰</button>
+</header>
+<main>
+<section class="hero">
+<div class="scene"><img class="show" src="assets/hero.png" alt=""><img src="assets/car.png" alt=""><img src="assets/home.png" alt=""></div>
+<div class="intro" aria-live="polite">
+<div class="tag">كيان للوساطة التجارية</div>
+<h1>طموحك أكبر<br><span>ومع كيان أقرب</span></h1>
+<p>نوصلك بالبنوك وشركات التمويل عشان تقارن بين عروض التمويل الشخصي والرهن العقاري وتقسيط السيارات والعقارات. ولو بتجهّز بيتك، بنساعدك في تقسيط تشطيب المنزل وشراء الأثاث والأجهزة المنزلية، من أول مقارنة لحد إتمام الإجراءات.</p>
+<div class="actions"><button class="gold" data-ask="2">ابدأ طلبك الآن <i>←</i></button><a class="btn" href="#calc"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 11h.4m3.4 0h.4m3.4 0h.4M8 15h.4m3.4 0h.4m3.4 0v3M8 18h.4m3.4 0h.4"/></svg>احسب قسطك</a></div>
+</div>
+<div class="controls" dir="ltr"><button aria-label="المشهد السابق">←</button><button aria-label="المشهد التالي">→</button><b>01</b><div class="line"></div>03</div>
+<a class="down" href="#services" aria-label="استكشف خدماتنا"><svg viewBox="0 0 24 32"><rect x="3" y="1" width="18" height="29" rx="9"/><path d="M12 7v6"/></svg></a>
+</section>
+<section id="services">
+<div class="tag">خدماتنا</div><h2>حلول تمويل تناسبك</h2>
+<div class="cards">
+<article><h3>تمويل السيارات</h3><p>نقارن عروض تقسيط سيارتك حسب المقدم المتاح والقسط اللي يناسب ميزانيتك.</p><button data-ask="0">اطلب تمويل سيارة ←</button></article>
+<article><h3>التمويل العقاري</h3><p>نساعدك تختار خطة سداد لبيتك الجديد ونراجع معاك المستندات المطلوبة.</p><button data-ask="1">اطلب تمويل عقار ←</button></article>
+<article><h3>التمويل الشخصي</h3><p>بنقارن عروض التمويل الشخصي حسب المبلغ اللي محتاجه والقسط المناسب لدخلك.</p><button data-ask="3">اطلب تمويل شخصي ←</button></article>
+<article><h3>تشطيب المنزل</h3><p>من تكلفة الخامات للمصنعية، بنساعدك تختار خطة تقسيط تناسب ميزانية التشطيب.</p><button data-ask="4">اطلب تمويل التشطيب ←</button></article>
+<article><h3>شراء الأثاث</h3><p>سواء بتفرش بيتك بالكامل أو بتجدّد غرفة، بنقارن لك عروض تقسيط الأثاث.</p><button data-ask="5">اطلب تقسيط الأثاث ←</button></article>
+<article><h3>شراء الأجهزة المنزلية</h3><p>حدّد الأجهزة اللي محتاجها وهنساعدك تقارن بين خطط السداد حسب المقدم والمدة.</p><button data-ask="6">اطلب تقسيط الأجهزة ←</button></article>
+</div>
+<div class="advice mortgage"><div><h3>الرهن العقاري</h3><p>لو عندك عقار وبتدور على تمويل بضمانه، بنساعدك تقارن بين العروض وتفهم شروط الرهن وتكلفة السداد.</p></div><button class="gold" data-ask="7">استفسر عن الرهن العقاري ←</button></div>
+<aside class="advice"><div><h3>استشارات التمويل</h3><p>محتار بين عرضين؟ نوضح لك الفرق في إجمالي التكلفة والرسوم ومدة السداد.</p></div><button class="contact" data-ask="2">اطلب استشارة ←</button></aside>
+</section>
+<section id="calc"><div class="tag">حاسبة الأقساط</div><h2>احسب قسطك الشهري</h2>
+<div class="grid"><form id="numbers">
+<label>السعر بالجنيه المصري<input id="price" type="number" min="1" max="1000000000" value="1000000" required></label>
+<label>المقدم بالجنيه<input id="deposit" type="number" min="0" value="300000" required></label>
+<label>مدة السداد بالسنوات<input id="years" type="number" min="1" max="40" value="5" required></label>
+<label>العائد السنوي المتناقص ٪<input id="rate" type="number" min="0" max="100" step="any" placeholder="أدخل نسبة العرض" required></label></form>
+<div class="result">القسط الشهري التقديري<output aria-live="polite"></output><small>الحساب بأقساط متساوية، من غير رسوم أو تأمين. الأرقام للتوضيح والعرض النهائي من جهة التمويل.</small><button class="gold" data-ask="2">ناقش الحسبة مع مستشار</button></div></div></section>
+<section id="about" class="grid"><div><div class="tag">من نحن</div><h2>كيان للوساطة التجارية</h2></div><p>في كيان بنكون حلقة الوصل بينك وبين البنوك والشركات. بنبدأ بفهم احتياجك وميزانيتك، وبنقارن خطط التمويل المتاحة معاك، وبنتابع طلبك خطوة بخطوة لحد ما تعرف قرار جهة التمويل.</p></section>
+<section id="faq"><div class="tag">الأسئلة الشائعة</div><h2>قبل ما تبدأ</h2>
+<details><summary>هل كيان بتقدم التمويل مباشرة؟</summary><p>كيان وسيط تجاري بيساعدك في المقارنة والتقديم.</p></details>
+<details><summary>أجهّز إيه للاستشارة الأولى؟</summary><p>حدد المبلغ اللي محتاجه، والمقدم المتاح لو فيه، والقسط اللي تقدر تدفعه كل شهر. لو عندك عرض بالفعل جهّز تفاصيله للمقارنة.</p></details>
+<details><summary>ليه القسط الفعلي ممكن يختلف عن الحاسبة؟</summary><p>الحاسبة بتعتمد على البيانات اللي بتدخلها. طريقة حساب العائد وتكاليف التأمين والمصاريف الإدارية في العرض النهائي ممكن تغيّر المبلغ.</p></details></section><section id="contact">
+<div class="tag">تواصل معنا</div>
+<address class="reach">
+<a href="tel:+201002409379"><svg viewBox="0 0 24 24"><path d="M22 17v3a2 2 0 0 1-2 2A20 20 0 0 1 2 4a2 2 0 0 1 2-2h3l2 6-2 2a16 16 0 0 0 7 7l2-2z"/></svg><span>اتصل بنا<b dir="ltr">01002409379</b></span></a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=22+شارع+الطيران+مدينة+نصر+القاهرة+مصر" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>افتح العنوان على الخريطة<b>22 شارع الطيران، مدينة نصر</b></span></a>
+</address>
+</section></main>
+<footer><img width="146" src="assets/logo.svg" alt="Kayan Co Tradex"><a href="#top">العودة للأعلى ↑</a></footer>
+<dialog aria-labelledby="heading"><button class="close" aria-label="إغلاق">×</button><h2 id="heading">جهّز طلبك</h2>
+<form id="request"><label>نوع الطلب<select><option>تمويل سيارة</option><option>تمويل عقار</option><option>استشارة تمويلية</option><option>تمويل شخصي</option><option>تشطيب المنزل</option><option>شراء الأثاث</option><option>شراء الأجهزة المنزلية</option><option>الرهن العقاري</option></select></label>
+<label>الاسم<input required maxlength="60" autocomplete="name"></label><label>رقم الموبايل<input type="tel" required pattern="[+0-9٠-٩ ]{8,18}" autocomplete="tel"></label>
+<label>تفاصيل الطلب<textarea rows="3"></textarea></label>
+<small>دي نسخة معاينة. تقدر تحمّل طلبك على جهازك، ومفيش بيانات بتتبعت للشركة.</small><button class="gold">تحميل الطلب ↓</button></form></dialog>
+<script src="app.js"></script></body></html>
+
+
